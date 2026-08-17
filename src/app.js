@@ -1,5 +1,5 @@
 import express from 'express';
-import { router as UserRouter } from '../src/routes/users.js';
+import { router as UserRouter } from './routes/auth.routes.js'
 
 const app = express();
 app.use(express.json());
